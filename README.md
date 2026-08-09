@@ -2,6 +2,7 @@
 Project Overview
 
 This project focuses on the design and performance analysis of compact decoders for SRAM arrays using the Gate Diffusion Input (GDI) technique. A 6T SRAM cell was designed and simulated using Cadence Virtuoso, followed by the implementation of 2×2 and 4×4 SRAM arrays. The proposed GDI-based compact decoder was evaluated against conventional CMOS decoders across 180 nm, 90 nm, and 45 nm technology nodes.
+
 SRAM Architecture
 
 
@@ -12,3 +13,10 @@ Decoder
 Sense amplifier
 Write driver
 Analysis of SRAM performance in terms of power, delay, area, and stability.
+
+Compact Decoder Design
+
+Designed conventional CMOS logic gates including inverter, NAND and NOR.
+Developed a GDI-based compact decoder to reduce transistor count and power consumption.
+Used Modified Gate Diffusion Input (MGDI) to improve voltage swing, reliability and compatibility with CMOS fabrication.
+Compared the proposed compact decoder with conventional CMOS decoder architecture.
