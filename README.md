@@ -20,3 +20,18 @@ Designed conventional CMOS logic gates including inverter, NAND and NOR.
 Developed a GDI-based compact decoder to reduce transistor count and power consumption.
 Used Modified Gate Diffusion Input (MGDI) to improve voltage swing, reliability and compatibility with CMOS fabrication.
 Compared the proposed compact decoder with conventional CMOS decoder architecture.
+
+Simulation & Performance Analysis
+
+Performed simulations using Cadence Virtuoso.
+Evaluated SRAM performance across 180 nm, 90 nm and 45 nm technology nodes.
+Analysed Static Noise Margin (SNM), power consumption, propagation delay and transistor count.
+Compared conventional CMOS and GDI-based implementations.
+
+Tools & Technologies
+
+Cadence Virtuoso | CMOS | GDI/MGDI | 6T SRAM | 2×2 & 4×4 SRAM Arrays | 45 nm | 90 nm | 180 nm | VLSI
+
+Project Outcome
+
+The proposed GDI-based compact decoder demonstrated reduced transistor count and power consumption compared with conventional CMOS decoders, providing a low-power, high-performance and scalable solution for SRAM architectures.
